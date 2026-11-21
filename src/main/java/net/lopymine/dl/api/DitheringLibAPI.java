@@ -10,6 +10,8 @@ import net.minecraft.resources.Identifier;
 public class DitheringLibAPI {
 
 	@Getter
+	private final Set<String> vanillaStringTargets = new HashSet<>();
+	@Getter
 	private final Set<Identifier> vanillaTargets = new HashSet<>();
 	@Getter
 	private final Set<String> irisTargets = new HashSet<>();

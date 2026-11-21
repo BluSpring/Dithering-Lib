@@ -23,8 +23,19 @@ public class IrisDitheringShaderManager {
 
 	@SuppressWarnings("BooleanMethodIsAlwaysInverted")
 	public static boolean isTargetShader(ShaderKey key) {
-		ProgramId id = key.getProgram();
-		return DitheringLibAPI.getInstance().getIrisTargets().contains(id.name().toLowerCase(Locale.ROOT));
+		String name = key.getProgram().name().toLowerCase(Locale.ROOT);
+		for (String target : DitheringLibAPI.getInstance().getIrisTargets()) {
+			if (target.endsWith("*") && name.startsWith(target.substring(0, target.length() - 1))) {
+				return true;
+			}
+			if (target.startsWith("*") && name.endsWith(target.substring(1))) {
+				return true;
+			}
+			if (target.equals(name)) {
+				return true;
+			}
+		}
+		return false;
 	}
 
 	public static void clear() {

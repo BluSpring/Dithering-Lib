@@ -30,6 +30,11 @@ public class DitheringLibClient {
 	private static final Set<Identifier> VANILLA_TARGETS_3 = Set.of(
 			Identifier.fromNamespaceAndPath("minecraft", "core/particle")
 	);
+	private static final Set<String> VANILLA_STRING_TARGETS = Set.of(
+			"rendertype_entity_*",
+			"rendertype_armor_*",
+			"rendertype_item_*"
+	);
 
 	private static final Set<String> IRIS_TARGETS = Set.of("entities", "entitiestrans");
 	private static final Set<String> IRIS_TARGETS_2 = Set.of("hand", "hand_water");
@@ -48,6 +53,8 @@ public class DitheringLibClient {
 			api.getVanillaTargets().addAll(VANILLA_TARGETS);
 			api.getVanillaTargets().addAll(VANILLA_TARGETS_2);
 			api.getVanillaTargets().addAll(VANILLA_TARGETS_3);
+
+			api.getVanillaStringTargets().addAll(VANILLA_STRING_TARGETS);
 		}
 	}
 }

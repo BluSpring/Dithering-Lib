@@ -1,2 +1,1 @@
-- Ported to 26.2
-- Better Iris compatibility
+- New API for string targets
