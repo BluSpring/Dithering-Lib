@@ -15,7 +15,6 @@ import org.spongepowered.asm.mixin.injection.At;
 import net.minecraft.resources.Identifier;
 
 @Mixin(PipelineBuilder.class)
-//? }
 public abstract class PipelineBuilderMixin {
     @WrapOperation(
         method = "loadShaderSource",
@@ -33,3 +32,4 @@ public abstract class PipelineBuilderMixin {
         return baseSource == null ? null : VanillaDitherShaderPatcher.patchFragmentShader(baseSource);
     }
 }
+//? }
