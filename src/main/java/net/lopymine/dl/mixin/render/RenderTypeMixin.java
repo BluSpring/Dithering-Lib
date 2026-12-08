@@ -79,7 +79,7 @@ public class RenderTypeMixin {
 			this.ditheringLib$bl2 = true;
 			return;
 		}
-		/*? if >= 26.3 {*/CompiledRenderPipeline/*? } else {*//*RenderPipeline*//*? }*/ ditheringPipeline = VanillaDitheringShaderManager.getDitheringPipeline(pipeline);
+		var ditheringPipeline = VanillaDitheringShaderManager.getDitheringPipeline(pipeline);
 		if (ditheringPipeline != null) {
 			this.ditheringLib$lastRenderPipeline          = pipeline;
 			this.ditheringLib$lastDitheringRenderPipeline = ditheringPipeline;

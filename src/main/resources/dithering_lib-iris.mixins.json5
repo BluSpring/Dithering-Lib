@@ -15,7 +15,9 @@
 		"IrisRenderingPipelineMixin",
 		//? if < 26.3
 		//"GlRenderPipelineMixin",
-		"RenderPipelineMixin"
+		"RenderPipelineMixin",
+		//? if >= 26.3
+		"ExtendedShader263Mixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
